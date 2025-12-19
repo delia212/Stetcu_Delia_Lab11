@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Stetcu_Delia_Lab11/Stetcu_Delia_Lab11.csproj" Id="ee81e328-0291-4bd7-b4c0-187b10cf6ba8">
+    <Deploy Solution="Debug|*" />
+  </Project>
+  <Project Path="WebAPI.csproj" />
+</Solution>
